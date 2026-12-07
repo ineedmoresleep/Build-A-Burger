@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build-a-Burger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍔 Build-a-Burger</h1>
+        <p>Build your perfect burger!</p>
+    </header>
+
+    <main>
+
+        <section class="builder">
+
+            <h2>Choose Your Burger</h2>
+
+            <label for="burger">Burger:</label>
+            <select id="burger">
+                <option value="Classic Burger">Classic Burger - $7</option>
+                <option value="Cheeseburger">Cheeseburger - $8</option>
+                <option value="Bacon Burger">Bacon Burger - $9</option>
+                <option value="Veggie Burger">Veggie Burger - $7</option>
+            </select>
+
+            <h2>Add Toppings</h2>
+
+            <label>
+                <input type="checkbox" class="topping" value="Cheese">
+                Cheese - $1
+            </label>
+
+            <label>
+                <input type="checkbox" class="topping" value="Bacon">
+                Bacon - $2
+            </label>
+
+            <label>
+                <input type="checkbox" class="topping" value="Lettuce">
+                Lettuce - $0.50
+            </label>
+
+            <label>
+                <input type="checkbox" class="topping" value="Tomato">
+                Tomato - $0.50
+            </label>
+
+            <label>
+                <input type="checkbox" class="topping" value="Pickles">
+                Pickles - $0.50
+            </label>
+
+            <label>
+                <input type="checkbox" class="topping" value="Jalapeños">
+                Jalapeños - $0.50
+            </label>
+
+            <button onclick="buildOrder()">Build My Burger</button>
+
+        </section>
+
+
+        <section class="receipt">
+
+            <h2>Your Order</h2>
+
+            <div id="orderOutput">
+                <p>Your burger will appear here.</p>
+            </div>
+
+            <h3 id="total">Total: $0.00</h3>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
